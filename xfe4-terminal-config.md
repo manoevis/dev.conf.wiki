@@ -47,6 +47,6 @@ argument first:
 ```
 
 To make sure this happens every time XFCE4 comes up, add an entry to
-_Settings _> _Session and Startup_ > _Application Autostart_, as shown below:
+_Settings_ > _Session and Startup_ > _Application Autostart_, as shown below:
 
 ![Swaping caps](https://lh3.googleusercontent.com/KWB5eyR7mf09WVLR1wh-Oc4ltnB88hMQwZZHMEIdJTE8L2GpzeXl8FA42qVmhphLCri9EoDH=w1894-h899-rw)
